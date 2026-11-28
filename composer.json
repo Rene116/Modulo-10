@@ -1,0 +1,13 @@
+{
+    "name": "albertogonzalez/modulo10",
+    "type": "project",
+    "authors": [
+        {
+            "name": "Alberto Gonzalez",
+            "email": "betogonzalez20016@gmail.com"
+        }
+    ],
+    "require": {
+        "psy/psysh": "^0.12.24"
+    }
+}
